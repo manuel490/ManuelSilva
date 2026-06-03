@@ -73,9 +73,9 @@ export default function Home() {
           {/* Hero Left: Copy & Main pitch */}
           <div className="lg:col-span-7 flex flex-col justify-center text-left">
             {/* Status Badge */}
-            <div className="inline-flex items-center space-x-2 bg-emerald-500/10 border border-emerald-500/30 text-emerald-600 dark:text-emerald-400 px-4 py-1.5 rounded-full w-max mb-6 float-animation">
-              <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
-              <span className="text-xs font-semibold uppercase tracking-wider">{t.hero.badge}</span>
+            <div className="inline-flex items-center space-x-2 bg-emerald-500/10 border border-emerald-500/30 text-emerald-600 dark:text-emerald-400 px-4 py-1.5 rounded-full max-w-full mb-6 float-animation">
+              <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse flex-shrink-0"></span>
+              <span className="text-[10px] sm:text-xs font-semibold uppercase tracking-wider">{t.hero.badge}</span>
             </div>
 
             {/* Main Title / Hook */}
