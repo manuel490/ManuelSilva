@@ -509,7 +509,7 @@ export default function Home() {
           {/* Scroll back to top */}
           <button
             onClick={() => handleScrollTo('hero')}
-            className="w-10 h-10 rounded-full bg-slate-800 hover:bg-primary-600 text-slate-404 hover:text-white flex items-center justify-center transition-all duration-300 hover:scale-110 shadow-lg cursor-pointer"
+            className="w-10 h-10 rounded-full bg-slate-800 hover:bg-primary-600 text-slate-300 hover:text-white flex items-center justify-center transition-all duration-300 hover:scale-110 shadow-lg cursor-pointer"
             title="Volver arriba"
           >
             <i className="fas fa-chevron-up"></i>
