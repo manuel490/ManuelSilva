@@ -22,7 +22,7 @@ export const translations = {
       projects: "Proyectos",
       experience: "Experiencia",
       contact: "Contacto",
-      hire: "Contrátame"
+      hire: "Contáctame"
     },
     hero: {
       badge: "Comprometido profesionalmente & en constante evolución",
@@ -238,7 +238,7 @@ export const translations = {
       projects: "Projects",
       experience: "Experience",
       contact: "Contact",
-      hire: "Hire Me"
+      hire: "Contact Me"
     },
     hero: {
       badge: "Professionally committed & constantly evolving",
@@ -454,7 +454,7 @@ export const translations = {
       projects: "Projectes",
       experience: "Experiència",
       contact: "Contacte",
-      hire: "Contracta'm"
+      hire: "Contacta'm"
     },
     hero: {
       badge: "Compromès professionalment i en constant evolució",
